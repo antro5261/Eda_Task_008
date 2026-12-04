@@ -149,6 +149,6 @@ This project explores student performance in mathematics, reading, and writing t
 
 ---
 
-**Author:** WILSON JEBASEELAN J  
+**Author:**ANTRO NITHISDON GOWTHAM G  
 **Task:** EDA Task 8 – Exploratory Data Analysis  
 **Dataset:** StudentsPerformance.csv
